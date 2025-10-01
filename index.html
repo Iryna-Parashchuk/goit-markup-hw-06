@@ -22,7 +22,7 @@
   </head>
 
   <body>
-    <!-- Header -->
+    <!-- HEADER -->
     <header class="page-header">
       <div class="container header-container">
         <nav class="header-nav">
@@ -52,15 +52,108 @@
             </li>
           </ul>
         </address>
+
+        <!-- Mobile button in Header -->
+        <button class="burger-btn" type="button" data-menu-open>
+          <svg class="burger-icon" width="24" height="24">
+            <use href="./images/icons.svg#icon-burger"></use>
+          </svg>
+        </button>
+      </div>
+
+      <!-- MOBILE MENU -->
+      <div class="mobile-menu" data-menu>
+        <div class="container mobile-menu-container">
+          <!-- Button mobile menu Close -->
+          <button class="mobile-menu-close" data-menu-close>
+            <svg class="mobile-menu-icon" width="8" height="8">
+              <use href="./images/icons.svg#icon-close"></use>
+            </svg>
+          </button>
+          <!-- Navigation -->
+          <div class="mobile-menu-nav-container">
+            <nav class="mobile-menu-nav">
+              <ul class="mobile-menu-list">
+                <li class="mobile-menu-item">
+                  <a class="mobile-menu-link current" href="./index.html"
+                    >Studio</a
+                  >
+                </li>
+                <li class="mobile-menu-item">
+                  <a class="mobile-menu-link" href="">Portfolio</a>
+                </li>
+                <li class="mobile-menu-item">
+                  <a class="mobile-menu-link" href="">Contacts</a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+          <!-- Address -->
+          <address class="mobile-menu-contacts">
+            <ul class="mobile-menu-contacts-list">
+              <li class="mobile-menu-contacts-item">
+                <a
+                  class="mobile-menu-contacts-link current-tel"
+                  href="tel:+110001111111"
+                  >+11 (000) 111-11-11</a
+                >
+              </li>
+              <li class="mobile-menu-contacts-item">
+                <a
+                  class="mobile-menu-contacts-link"
+                  href="mailto:info@devstudio.com"
+                  >info@devstudio.com</a
+                >
+              </li>
+            </ul>
+          </address>
+          <!-- Social links -->
+          <ul class="mobile-menu-social-list">
+            <li class="mobile-menu-social-item">
+              <a
+                class="mobile-menu-social-link"
+                href="#"
+                aria-label="Instagram"
+              >
+                <svg class="social-icon" width="24" height="24">
+                  <use href="./images/icons.svg#icon-instagram"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="mobile-menu-social-item">
+              <a class="mobile-menu-social-link" href="#" aria-label="Twitter">
+                <svg class="social-icon" width="24" height="24">
+                  <use href="./images/icons.svg#icon-twitter"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="mobile-menu-social-item">
+              <a class="mobile-menu-social-link" href="#" aria-label="Facebook">
+                <svg class="social-icon" width="24" height="24">
+                  <use href="./images/icons.svg#icon-facebook"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="mobile-menu-social-item">
+              <a class="mobile-menu-social-link" href="#" aria-label="LinkedIn">
+                <svg class="social-icon" width="24" height="24">
+                  <use href="./images/icons.svg#icon-linkedin"></use>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
       </div>
     </header>
 
-    <!-- Main -->
+    <!-- HERO -->
     <main class="page-main">
       <section class="hero">
         <div class="container hero-container">
           <h1 class="hero-title">Effective Solutions for Your Business</h1>
-          <button class="hero-btn" type="button">Order Service</button>
+          <button class="hero-btn" type="button" data-modal-open>
+            Order Service
+          </button>
         </div>
       </section>
 
@@ -128,6 +221,10 @@
           <ul class="team-list">
             <li class="team-card">
               <img
+                srcset="
+                  ./images/mark-guerrero.jpg    1x,
+                  ./images/mark-guerrero-2x.jpg 2x
+                "
                 src="./images/mark-guerrero.jpg"
                 alt="Product Designer Mark Guerrero"
                 width="264"
@@ -171,6 +268,7 @@
 
             <li class="team-card">
               <img
+                srcset="./images/tom-ford.jpg 1x, ./images/tom-ford-2x.jpg 2x"
                 src="./images/tom-ford.jpg"
                 alt="Frontend Developer Tom Ford"
                 width="264"
@@ -214,6 +312,10 @@
 
             <li class="team-card">
               <img
+                srcset="
+                  ./images/camila-garcia.jpg    1x,
+                  ./images/camila-garcia-2x.jpg 2x
+                "
                 src="./images/camila-garcia.jpg"
                 alt="Marketing specialist Camila Garcia"
                 width="264"
@@ -257,6 +359,10 @@
 
             <li class="team-card">
               <img
+                srcset="
+                  ./images/daniel-wilson.jpg    1x,
+                  ./images/daniel-wilson-2x.jpg 2x
+                "
                 src="./images/daniel-wilson.jpg"
                 alt="UI Designer Daniel Wilson"
                 width="264"
@@ -309,12 +415,35 @@
           <ul class="portfolio-list">
             <li class="portfolio-card">
               <div class="portfolio-card-cover">
-                <img
-                  src="./images/img-1.jpg"
-                  alt="Banking App interface screens"
-                  width="360"
-                  height="300"
-                />
+                <picture>
+                  <source
+                    srcset="
+                      ./images/img-1.jpg            1x,
+                      ./images/img-1-desktop-2x.jpg 2x
+                    "
+                    media="(min-width: 1158px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/img-1-tab.jpg    1x,
+                      ./images/img-1-tab-2x.jpg 2x
+                    "
+                    media="(min-width: 768px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/img-1-mob.jpg    1x,
+                      ./images/img-1-mob-2x.jpg 2x
+                    "
+                    media="(max-width: 767px)"
+                  />
+                  <img
+                    src="./images/img-1.jpg"
+                    alt="Banking App interface screens"
+                    width="360"
+                  />
+                </picture>
+
                 <p class="portfolio-card-text">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -330,12 +459,35 @@
 
             <li class="portfolio-card">
               <div class="portfolio-card-cover">
-                <img
-                  src="./images/img-2.jpg"
-                  alt="Cashless Payment using phone"
-                  width="360"
-                  height="300"
-                />
+                <picture>
+                  <source
+                    srcset="
+                      ./images/img-2.jpg            1x,
+                      ./images/img-2-desktop-2x.jpg 2x
+                    "
+                    media="(min-width: 1158px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/img-2-tab.jpg    1x,
+                      ./images/img-2-tab-2x.jpg 2x
+                    "
+                    media="(min-width: 768px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/img-2-mob.jpg    1x,
+                      ./images/img-2-mob-2x.jpg 2x
+                    "
+                    media="(max-width: 767px)"
+                  />
+                  <img
+                    src="./images/img-2.jpg"
+                    alt="Cashless Payment using phone"
+                    width="360"
+                  />
+                </picture>
+
                 <p class="portfolio-card-text">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -351,12 +503,35 @@
 
             <li class="portfolio-card">
               <div class="portfolio-card-cover">
-                <img
-                  src="./images/img-3.jpg"
-                  alt="Meditation App on a laptop and a phone"
-                  width="360"
-                  height="300"
-                />
+                <picture>
+                  <source
+                    srcset="
+                      ./images/img-3.jpg            1x,
+                      ./images/img-3-desktop-2x.jpg 2x
+                    "
+                    media="(min-width: 1158px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/img-3-tab.jpg    1x,
+                      ./images/img-3-tab-2x.jpg 2x
+                    "
+                    media="(min-width: 768px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/img-3-mob.jpg    1x,
+                      ./images/img-3-mob-2x.jpg 2x
+                    "
+                    media="(max-width: 767px)"
+                  />
+                  <img
+                    src="./images/img-3.jpg"
+                    alt="Meditation App on a laptop and a phone"
+                    width="360"
+                  />
+                </picture>
+
                 <p class="portfolio-card-text">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -372,12 +547,35 @@
 
             <li class="portfolio-card">
               <div class="portfolio-card-cover">
-                <img
-                  src="./images/img-4.jpg"
-                  alt="Taxi Service phone holder in car"
-                  width="360"
-                  height="300"
-                />
+                <picture>
+                  <source
+                    srcset="
+                      ./images/img-4.jpg            1x,
+                      ./images/img-4-desktop-2x.jpg 2x
+                    "
+                    media="(min-width: 1158px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/img-4-tab.jpg    1x,
+                      ./images/img-4-tab-2x.jpg 2x
+                    "
+                    media="(min-width: 768px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/img-4-mob.jpg    1x,
+                      ./images/img-4-mob-2x.jpg 2x
+                    "
+                    media="(max-width: 767px)"
+                  />
+                  <img
+                    src="./images/img-4.jpg"
+                    alt="Taxi Service phone holder in car"
+                    width="360"
+                  />
+                </picture>
+
                 <p class="portfolio-card-text">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -393,12 +591,35 @@
 
             <li class="portfolio-card">
               <div class="portfolio-card-cover">
-                <img
-                  src="./images/img-5.jpg"
-                  alt="Screen Illustrations set"
-                  width="360"
-                  height="300"
-                />
+                <picture>
+                  <source
+                    srcset="
+                      ./images/img-5.jpg            1x,
+                      ./images/img-5-desktop-2x.jpg 2x
+                    "
+                    media="(min-width: 1158px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/img-5-tab.jpg    1x,
+                      ./images/img-5-tab-2x.jpg 2x
+                    "
+                    media="(min-width: 768px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/img-5-mob.jpg    1x,
+                      ./images/img-5-mob-2x.jpg 2x
+                    "
+                    media="(max-width: 767px)"
+                  />
+                  <img
+                    src="./images/img-5.jpg"
+                    alt="Screen Illustrations set"
+                    width="360"
+                  />
+                </picture>
+
                 <p class="portfolio-card-text">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -414,12 +635,35 @@
 
             <li class="portfolio-card">
               <div class="portfolio-card-cover">
-                <img
-                  src="./images/img-6.jpg"
-                  alt="Smiling girl with a smartphone"
-                  width="360"
-                  height="300"
-                />
+                <picture>
+                  <source
+                    srcset="
+                      ./images/img-6.jpg            1x,
+                      ./images/img-6-desktop-2x.jpg 2x
+                    "
+                    media="(min-width: 1158px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/img-6-tab.jpg    1x,
+                      ./images/img-6-tab-2x.jpg 2x
+                    "
+                    media="(min-width: 768px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/img-6-mob.jpg    1x,
+                      ./images/img-6-mob-2x.jpg 2x
+                    "
+                    media="(max-width: 767px)"
+                  />
+                  <img
+                    src="./images/img-6.jpg"
+                    alt="Smiling girl with a smartphone"
+                    width="360"
+                  />
+                </picture>
+
                 <p class="portfolio-card-text">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -437,7 +681,7 @@
       </section>
     </main>
 
-    <!-- Footer -->
+    <!-- FOOTER -->
     <footer class="page-footer">
       <div class="container footer-container">
         <div class="footer-info">
@@ -508,11 +752,11 @@
     </footer>
 
     <!-- MODAL WINDOW -->
-    <div class="backdrop is-open">
+    <div class="backdrop" data-modal>
       <div class="modal">
         <!-- ELEMENTS INSIDE THE MODAL -->
         <!-- 1 Close window button -->
-        <button type="button" class="modal-close">
+        <button type="button" class="modal-close" data-modal-close>
           <svg class="modal-icon" width="8" height="8">
             <use href="./images/icons.svg#icon-close"></use>
           </svg>
@@ -591,10 +835,9 @@
               ><span class="modal-check-box"
                 ><svg class="check-icon" width="10" height="8">
                   <use href="./images/icons.svg#icon-check"></use></svg></span
-              >I accept the terms and conditions of the<a
-                class="modal-link"
-                href=""
-                >Privacy Policy</a
+              ><span class="modal-check-text"
+                >I accept the terms and conditions of the
+                <a class="modal-link" href="">Privacy Policy</a></span
               ></label
             >
           </div>
@@ -603,5 +846,8 @@
         </form>
       </div>
     </div>
+
+    <script src="./js/modal.js"></script>
+    <script src="./js/menu.js"></script>
   </body>
 </html>
