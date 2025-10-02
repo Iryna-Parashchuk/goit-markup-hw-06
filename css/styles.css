@@ -162,7 +162,7 @@ button {
   height: 100%;
 }
 
-.mobile-menu-nav {
+.mobile-menu-nav-container {
   margin-bottom: auto;
 }
 
@@ -204,7 +204,6 @@ button {
   flex-direction: column;
   align-items: flex-start;
   gap: 40px;
-  margin-bottom: 168px;
 }
 
 .mobile-menu-link {
@@ -1099,11 +1098,6 @@ button {
   }
 
   /* ===== Team ===== */
-  .team {
-    padding-left: 108px;
-    padding-right: 108px;
-  }
-
   .team-list {
     gap: 64px 24px;
   }
@@ -1307,7 +1301,7 @@ button {
   .footer-container {
     max-width: 1158px;
     margin: 0 auto;
-    padding: 0;
+    padding: 0 15px;
     justify-content: space-between;
     flex-wrap: nowrap;
   }
